@@ -42,17 +42,7 @@ Only the first score was blind. The full story is in [The honesty rule](#the-hon
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A[Old API spec] --> C[1. Compare specs<br/>plain code]
-  B[New API spec] --> C
-  D[Existing documentation] --> E
-  C --> E[2. Check and label<br/>plain code]
-  E --> F[3. Fix and double check<br/>AI: Claude Haiku]
-  F --> G[4. Human approves]
-  G --> H[5. Publish + MCP server]
-  H --> I[AI assistants]
-```
+![How TruthLayer works: old spec, new spec and existing docs go through compare specs, check and label, AI fix and double check, human approval, then publish and MCP server to AI assistants](assets/pipeline.png)
 
 1. **Compare the specs.** It lines up the old and new official API definitions and lists what changed, was renamed or is gone.
 2. **Check and label.** It reads the documentation line by line, asks "is this still true?", and labels every problem, critical ones first.
